@@ -113,6 +113,24 @@ Der Gesamtpreis für ein Fahrzeug bestehend aus Sonderausstattung und Klasse sol
 
 \subsection{Designentscheidungen}
 
+Die Basis-Klasse \textit{CarRenral} hält jeweils einen Vektor mit verfügbaren und nich verfügbaren \textit{ICarComponents} welche die erzeugten Autos darstellen. Wird ein neues Auto hinzugefügt, ist es automatisch verfügbar also im Container der verfügbaren \textit{ICarComponents}.
+
+Mit den Methoden \textit{GetAvailable} und \textit{GetReserved} werden alle den Suchkriterien entsprechende Autos in Form eines std::vectors aus Rawpointern, welche auf die gefundenen Elemente zeigen, zurückgegeben. Rawpointer werden aus diesem Grund verwendet, da intern die Autos als std::unique\_ptr gespeichert werden. Somit liegt auch die Verantwortung beim Aufrufer die Elemente hinter den Rawpointern nicht zu löschen.
+
+Um die Methoden Reserve und Back zu realisieren muss das jeweils angegebene Car von einem Container (verfügbare oder nicht verfügbare Autos) in den anderen verschoben werden. Dies wird mittels einer Hilfsfunktion \textit{MoveCar} umgesetzt, welche das angegebene Auto aus einem Container löscht und es in den anderen einfügt.
+\\
+
+Um einem Auto (theoretisch) beliebig viele Ausstattungselemente hinzufügen zu können wird hier das Decorator Pattern verwendet. Damit wird eine allgemeine 'Auto-Komponente' mittels Interface dargestellt welches die Implementierungen \textit{Feature} und \textit{CarBase} ableitet.
+
+Ein Feature besitzt als Member eine Referenz welche entweder auf ein weiteres Feature(\textit{Feature}) oder eine konkrete Auto-Basis(\textit{CarBase}) verweisen kann. Eine Auto-Basis speicher die Information über den Autohersteller und die Typbezeichnung, ist aber abstrakt. Um ein Auto zusätzlich nochmal in verschiedene Kategorien zu unterteilen, vererbt diese Klasse nochmal an die schließlich konkreten Autos welche Namen der Kategorie und den entsprechenden Preis speichern. Die Klasse \textit{Feature} vererbt ebenfalls nochmal an konkrete Features welche den Namen dieses konkreten Features und den dazugehörigen Preis speichern.
+\\
+
+Somit ist ein Auto eine 'Kette' welche aus beliebig vielen (auch 0) Features besteht und mit einer Auto-Basis endet.
+Das ist einerseits praktisch bei der Preisberechnung und beim Ausgeben (\textit{Print}), da die Preise der Features beim durchlaufen einfach aufsummiert  bzw. die Namen der Features nacheinander ausgegeben werden können. Anderseits hat dies auch den Nachteil das beim anfragen des Herstellernamens oder der Typenbezeichung zuerst die gesamte Feature-Kette durchlaufen werden muss um an die Daten die in der Auto-Basis liegen zu gelangen.
+\\
+
+Durch eine allgemeine Implementierung der Basis-Klassen \textit{Feature} und \textit{CarBase} können ohne Probleme weitere Features und Autokategorien mit eigenen Preisen hinzugefügt werden.
+
 \section{Dokumentation der Komponenten (Klassen)}
 
 Die HTML-Startdatei befindet sich im Verzeichnis \href{run:./../doxy/html/index.html}{./../doxy/html/index.html}
