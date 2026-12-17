@@ -1,0 +1,183 @@
+Visual Leak Detector read settings from: C:\Program Files (x86)\Visual Leak Detector\vld.ini
+Visual Leak Detector Version 2.5.1 installed.
+Running main() from D:\a\_work\1\s\googletest\googletest\src\gtest_main.cc
+[==========] Running 20 tests from 10 test cases.
+[----------] Global test environment set-up.
+[----------] 6 tests from CarRental
+[ RUN      ] CarRental.nullptr
+[       OK ] CarRental.nullptr (0 ms)
+[ RUN      ] CarRental.Empty
+[       OK ] CarRental.Empty (0 ms)
+[ RUN      ] CarRental.SingleCar
+Compact Car: VW Golf 4
+This car has the following Features:
+Navigation
+
+Compact Car: VW Golf 4
+This car has the following Features:
+Navigation
+
+Compact Car: VW Golf 4
+This car has the following Features:
+Navigation
+
+[       OK ] CarRental.SingleCar (1 ms)
+[ RUN      ] CarRental.SameCar
+Premium Car: Audi RS5
+This car has the following Features:
+AC Unit
+
+Premium Car: Audi RS5
+This car has the following Features:
+Matrix LED
+
+Premium Car: Audi RS5
+This car has the following Features:
+Matrix LED
+
+Premium Car: Audi RS5
+This car has the following Features:
+AC Unit
+
+Premium Car: Audi RS5
+This car has the following Features:
+AC Unit
+
+Premium Car: Audi RS5
+This car has the following Features:
+Matrix LED
+
+Premium Car: Audi RS5
+This car has the following Features:
+AC Unit
+
+Premium Car: Audi RS5
+This car has the following Features:
+Matrix LED
+
+[       OK ] CarRental.SameCar (1 ms)
+[ RUN      ] CarRental.MultipleCars
+Compact Car: Compact 1
+This car has the following Features:
+AC Unit
+
+Mid-size Car: MidSize 1
+This car has the following Features:
+Navigation
+
+Premium Car: Premium 1
+This car has the following Features:
+Matrix LED
+
+SUV Car: SUV 1
+This car has the following Features:
+Cruise control
+
+Compact Car: Compact 1
+This car has the following Features:
+AC Unit
+
+Mid-size Car: MidSize 1
+This car has the following Features:
+Navigation
+
+Premium Car: Premium 1
+This car has the following Features:
+Matrix LED
+
+SUV Car: SUV 1
+This car has the following Features:
+Cruise control
+
+[       OK ] CarRental.MultipleCars (1 ms)
+[ RUN      ] CarRental.ForeignCar
+[       OK ] CarRental.ForeignCar (0 ms)
+[----------] 6 tests from CarRental (8 ms total)
+
+[----------] 2 tests from Decorator
+[ RUN      ] Decorator.Multiple
+Mid-size Car: Skoda Fabia
+This car has the following Features:
+Cruise control, Navigation, Matrix LED, AC Unit
+
+[       OK ] Decorator.Multiple (0 ms)
+[ RUN      ] Decorator.Duplicate
+Mid-size Car: Skoda Fabia
+This car has the following Features:
+Cruise control, Cruise control, Cruise control, Cruise control
+
+[       OK ] Decorator.Duplicate (0 ms)
+[----------] 2 tests from Decorator (2 ms total)
+
+[----------] 2 tests from CompactCarBase
+[ RUN      ] CompactCarBase.Getter
+[       OK ] CompactCarBase.Getter (1 ms)
+[ RUN      ] CompactCarBase.Print
+Compact Car: Fiat Punto
+This car has the following Features:
+Compact Car: Honda e
+This car has the following Features:
+[       OK ] CompactCarBase.Print (0 ms)
+[----------] 2 tests from CompactCarBase (2 ms total)
+
+[----------] 2 tests from MidSizeCarBase
+[ RUN      ] MidSizeCarBase.Getter
+[       OK ] MidSizeCarBase.Getter (0 ms)
+[ RUN      ] MidSizeCarBase.Print
+Mid-size Car: BMW 3er E36
+This car has the following Features:
+Mid-size Car: Toyota Prius
+This car has the following Features:
+[       OK ] MidSizeCarBase.Print (1 ms)
+[----------] 2 tests from MidSizeCarBase (2 ms total)
+
+[----------] 2 tests from PremiumCarBase
+[ RUN      ] PremiumCarBase.Getter
+[       OK ] PremiumCarBase.Getter (0 ms)
+[ RUN      ] PremiumCarBase.Print
+Premium Car: Audi RS5
+This car has the following Features:
+Premium Car: Fiat Multipla race-spec
+This car has the following Features:
+[       OK ] PremiumCarBase.Print (0 ms)
+[----------] 2 tests from PremiumCarBase (2 ms total)
+
+[----------] 2 tests from SUVCarBase
+[ RUN      ] SUVCarBase.Getter
+[       OK ] SUVCarBase.Getter (0 ms)
+[ RUN      ] SUVCarBase.Print
+SUV Car: Audi Q7
+This car has the following Features:
+SUV Car: BMW X5
+This car has the following Features:
+[       OK ] SUVCarBase.Print (1 ms)
+[----------] 2 tests from SUVCarBase (2 ms total)
+
+[----------] 1 test from MatrixLED
+[ RUN      ] MatrixLED.Getter
+[       OK ] MatrixLED.Getter (0 ms)
+[----------] 1 test from MatrixLED (0 ms total)
+
+[----------] 1 test from CruiseControl
+[ RUN      ] CruiseControl.Getter
+[       OK ] CruiseControl.Getter (0 ms)
+[----------] 1 test from CruiseControl (1 ms total)
+
+[----------] 1 test from Navigation
+[ RUN      ] Navigation.Getter
+[       OK ] Navigation.Getter (0 ms)
+[----------] 1 test from Navigation (1 ms total)
+
+[----------] 1 test from ACUnit
+[ RUN      ] ACUnit.Getter
+[       OK ] ACUnit.Getter (0 ms)
+[----------] 1 test from ACUnit (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 20 tests from 10 test cases ran. (27 ms total)
+[  PASSED  ] 20 tests.
+No memory leaks detected.
+Visual Leak Detector is now exiting.
+
+D:\HSD\Semester3\SDP3\Übung\SDP3_Uebung07\Beispiel01\x64\Debug\Beispiel01.exe (process 16096) exited with code 0 (0x0).
+Press any key to close this window . . .

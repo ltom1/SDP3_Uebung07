@@ -2,6 +2,7 @@
 #define ICARRENTAL_H
 
 #include "ICarComponent.h"
+#include "Object.h"
 
 #include <string>
 #include <ostream>
@@ -14,7 +15,7 @@
 /// 
 /// Has functionality for adding new, reserving, bringing back rentable cars.
 /// Cannot be copied or reassigned.
-class CarRental
+class CarRental : public Object
 {
 public:
 	/// @brief Default CTor.
