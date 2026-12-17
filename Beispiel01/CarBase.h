@@ -26,10 +26,10 @@ protected:
 
 private:
 	/// @brief The manufacturer brand
-	std::string mManufacturer;
+	std::string const mManufacturer;
 
 	/// @brief The manufacturer's type
-	std::string mType;
+	std::string const mType;
 
 };
 

@@ -208,96 +208,24 @@ TEST(SUVCarBase, Print) {
 
 TEST(MatrixLED, Getter) {
 
-	MatrixLED const feature1{nullptr};
-	MatrixLED::UPtr const feature2 = make_unique<MatrixLED>(nullptr);
-
-
 	try
 	{
-		size_t price = feature1.GetPrice();
+		MatrixLED const feature1{ nullptr };
 		FAIL();
 	}
 	catch (invalid_argument const& ex)
 	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
+		EXPECT_STREQ(ex.what(), "Nullptr provided");
 	}
 
 	try
 	{
-		size_t price = feature2->GetPrice();
+		MatrixLED::UPtr const feature2 = make_unique<MatrixLED>(nullptr);
 		FAIL();
 	}
 	catch (invalid_argument const& ex)
 	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
-	}
-
-	try
-	{
-		string_view name = feature1.GetManufacturer();
-		FAIL();
-	}
-	catch (invalid_argument const& ex)
-	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
-	}
-
-	try
-	{
-		string_view name = feature2->GetManufacturer();
-		FAIL();
-	}
-	catch (invalid_argument const& ex)
-	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
-	}
-
-	try
-	{
-		string_view name = feature1.GetType();
-		FAIL();
-	}
-	catch (invalid_argument const& ex)
-	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
-	}
-
-	try
-	{
-		string_view name = feature2->GetType();
-		FAIL();
-	}
-	catch (invalid_argument const& ex)
-	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
-	}
-	
-}
-
-TEST(MatrixLED, Print) {
-	ostringstream ost;
-
-	MatrixLED const feature1{ nullptr };
-	MatrixLED::UPtr const feature2 = make_unique<MatrixLED>(nullptr);
-
-	try
-	{
-		feature1.Print(ost);
-		FAIL();
-	}
-	catch (invalid_argument const& ex)
-	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
-	}
-
-	try
-	{
-		feature2->Print(ost);
-		FAIL();
-	}
-	catch (invalid_argument const& ex)
-	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
+		EXPECT_STREQ(ex.what(), "Nullptr provided");
 	}
 
 }
@@ -306,96 +234,24 @@ TEST(MatrixLED, Print) {
 
 TEST(CruiseControl, Getter) {
 
-	CruiseControl const feature1{ nullptr };
-	CruiseControl::UPtr const feature2 = make_unique<CruiseControl>(nullptr);
-
-
 	try
 	{
-		size_t price = feature1.GetPrice();
+		CruiseControl const feature1{ nullptr };
 		FAIL();
 	}
 	catch (invalid_argument const& ex)
 	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
+		EXPECT_STREQ(ex.what(), "Nullptr provided");
 	}
 
 	try
 	{
-		size_t price = feature2->GetPrice();
+		CruiseControl::UPtr const feature2 = make_unique<CruiseControl>(nullptr);
 		FAIL();
 	}
 	catch (invalid_argument const& ex)
 	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
-	}
-
-	try
-	{
-		string_view name = feature1.GetManufacturer();
-		FAIL();
-	}
-	catch (invalid_argument const& ex)
-	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
-	}
-
-	try
-	{
-		string_view name = feature2->GetManufacturer();
-		FAIL();
-	}
-	catch (invalid_argument const& ex)
-	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
-	}
-
-	try
-	{
-		string_view name = feature1.GetType();
-		FAIL();
-	}
-	catch (invalid_argument const& ex)
-	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
-	}
-
-	try
-	{
-		string_view name = feature2->GetType();
-		FAIL();
-	}
-	catch (invalid_argument const& ex)
-	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
-	}
-
-}
-
-TEST(CruiseControl, Print) {
-	ostringstream ost;
-
-	CruiseControl const feature1{ nullptr };
-	CruiseControl::UPtr const feature2 = make_unique<CruiseControl>(nullptr);
-
-	try
-	{
-		feature1.Print(ost);
-		FAIL();
-	}
-	catch (invalid_argument const& ex)
-	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
-	}
-
-	try
-	{
-		feature2->Print(ost);
-		FAIL();
-	}
-	catch (invalid_argument const& ex)
-	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
+		EXPECT_STREQ(ex.what(), "Nullptr provided");
 	}
 
 }
@@ -404,96 +260,24 @@ TEST(CruiseControl, Print) {
 
 TEST(Navigation, Getter) {
 
-	Navigation const feature1{ nullptr };
-	Navigation::UPtr const feature2 = make_unique<Navigation>(nullptr);
-
-
 	try
 	{
-		size_t price = feature1.GetPrice();
+		Navigation const feature1{ nullptr };
 		FAIL();
 	}
 	catch (invalid_argument const& ex)
 	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
+		EXPECT_STREQ(ex.what(), "Nullptr provided");
 	}
 
 	try
 	{
-		size_t price = feature2->GetPrice();
+		Navigation::UPtr const feature2 = make_unique<Navigation>(nullptr);
 		FAIL();
 	}
 	catch (invalid_argument const& ex)
 	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
-	}
-
-	try
-	{
-		string_view name = feature1.GetManufacturer();
-		FAIL();
-	}
-	catch (invalid_argument const& ex)
-	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
-	}
-
-	try
-	{
-		string_view name = feature2->GetManufacturer();
-		FAIL();
-	}
-	catch (invalid_argument const& ex)
-	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
-	}
-
-	try
-	{
-		string_view name = feature1.GetType();
-		FAIL();
-	}
-	catch (invalid_argument const& ex)
-	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
-	}
-
-	try
-	{
-		string_view name = feature2->GetType();
-		FAIL();
-	}
-	catch (invalid_argument const& ex)
-	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
-	}
-
-}
-
-TEST(Navigation, Print) {
-	ostringstream ost;
-
-	Navigation const feature1{ nullptr };
-	Navigation::UPtr const feature2 = make_unique<Navigation>(nullptr);
-
-	try
-	{
-		feature1.Print(ost);
-		FAIL();
-	}
-	catch (invalid_argument const& ex)
-	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
-	}
-
-	try
-	{
-		feature2->Print(ost);
-		FAIL();
-	}
-	catch (invalid_argument const& ex)
-	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
+		EXPECT_STREQ(ex.what(), "Nullptr provided");
 	}
 
 }
@@ -502,96 +286,24 @@ TEST(Navigation, Print) {
 
 TEST(ACUNit, Getter) {
 
-	ACUNit const feature1{ nullptr };
-	ACUNit::UPtr const feature2 = make_unique<ACUNit>(nullptr);
-
-
 	try
 	{
-		size_t price = feature1.GetPrice();
+		ACUNit const feature1{ nullptr };
 		FAIL();
 	}
 	catch (invalid_argument const& ex)
 	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
+		EXPECT_STREQ(ex.what(), "Nullptr provided");
 	}
 
 	try
 	{
-		size_t price = feature2->GetPrice();
+		ACUNit::UPtr const feature2 = make_unique<ACUNit>(nullptr);
 		FAIL();
 	}
 	catch (invalid_argument const& ex)
 	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
-	}
-
-	try
-	{
-		string_view name = feature1.GetManufacturer();
-		FAIL();
-	}
-	catch (invalid_argument const& ex)
-	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
-	}
-
-	try
-	{
-		string_view name = feature2->GetManufacturer();
-		FAIL();
-	}
-	catch (invalid_argument const& ex)
-	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
-	}
-
-	try
-	{
-		string_view name = feature1.GetType();
-		FAIL();
-	}
-	catch (invalid_argument const& ex)
-	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
-	}
-
-	try
-	{
-		string_view name = feature2->GetType();
-		FAIL();
-	}
-	catch (invalid_argument const& ex)
-	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
-	}
-
-}
-
-TEST(ACUNit, Print) {
-	ostringstream ost;
-
-	ACUNit const feature1{ nullptr };
-	ACUNit::UPtr const feature2 = make_unique<ACUNit>(nullptr);
-
-	try
-	{
-		feature1.Print(ost);
-		FAIL();
-	}
-	catch (invalid_argument const& ex)
-	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
-	}
-
-	try
-	{
-		feature2->Print(ost);
-		FAIL();
-	}
-	catch (invalid_argument const& ex)
-	{
-		EXPECT_STREQ(ex.what(), "Feature is not connected");
+		EXPECT_STREQ(ex.what(), "Nullptr provided");
 	}
 
 }

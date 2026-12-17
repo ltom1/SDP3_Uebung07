@@ -35,6 +35,14 @@ public:
 
 	/// @brief Virtual DTor.
 	virtual ~ICarComponent() = default;
+
+	/// @breif CTor of this class
+	ICarComponent() = default;
+
+	/// @brief Disallow copying
+	ICarComponent(ICarComponent const& other) = delete;
+	/// @brief Disallow assignment
+	ICarComponent& operator= (ICarComponent const& other) = delete;
 };
 
 #endif
