@@ -1,17 +1,17 @@
 #include "ACUnit.h"
 
-std::string const ACUNit::mName = "AC Unit";
+std::string const ACUnit::mName = "AC Unit";
 
-ACUNit::ACUNit(ICarComponent::UPtr next) :
+ACUnit::ACUnit(ICarComponent::UPtr next) :
 	Feature(std::move(next))
 {}
 
-size_t ACUNit::GetPrice() const
+size_t ACUnit::GetPrice() const
 {
     return mPrice + mNext->GetPrice();
 }
 
-void ACUNit::Print(std::ostream& ost) const
+void ACUnit::Print(std::ostream& ost) const
 {
 	mFeatureCounter++;
 	mNext->Print(ost);

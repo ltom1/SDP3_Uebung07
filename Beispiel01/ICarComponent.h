@@ -36,7 +36,8 @@ public:
 	/// @brief Virtual DTor.
 	virtual ~ICarComponent() = default;
 
-	/// @breif CTor of this class
+protected:
+	/// @brief CTor of this class
 	ICarComponent() = default;
 
 	/// @brief Disallow copying

@@ -6,12 +6,12 @@
 /// @author Philip Ackermann
 /// @date 03.12.2026
 /// @brief a car feature
-class ACUNit : public Feature
+class ACUnit : public Feature
 {
 public:
 	/// @brief CTor
 	/// @praram[in] next The next connected Feature or CarBase
-	ACUNit(ICarComponent::UPtr next);
+	ACUnit(ICarComponent::UPtr next);
 
 	/// @brief Gets the total price for this car
 	/// @returns The price of this component and all subcomponents
